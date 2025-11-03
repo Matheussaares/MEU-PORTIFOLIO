@@ -1,0 +1,54 @@
+/* Conteúdo para app/Layout.module.css */
+
+.header {
+  background-color: #fff;
+  border-bottom: 1px solid #eaeaea;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  /* Aplicando a fonte sans-serif definida no layout */
+  font-family: var(--font-geist-sans); 
+}
+
+.logo a {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #000;
+}
+
+.nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.nav a:hover {
+  color: #0070f3;
+}
+
+.main {
+  min-height: 80vh; /* Garante que o conteúdo empurre o rodapé para baixo */
+  padding: 2rem;
+  /* Aplicando a fonte sans-serif definida no layout */
+  font-family: var(--font-geist-sans);
+}
+
+.footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid #eaeaea;
+  margin-top: 2rem;
+  color: #888;
+  font-family: var(--font-geist-sans);
+}
